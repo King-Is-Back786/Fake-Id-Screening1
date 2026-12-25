@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+screening.db
+*.jpg
+*.jpeg
+card*.png
